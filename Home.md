@@ -21,3 +21,4 @@ Notebook4 - update OSM
 - filter on ways with good enough prediction quality / probability
 - update selected wayID in the open street map
 - clarify broader usage.
+  -  https://wiki.openstreetmap.org/wiki/Automated_Edits_code_of_conduct
